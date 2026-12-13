@@ -1,2 +1,0 @@
-hello,this is test1_2 and more
-and this is new line for to test :)
